@@ -1,0 +1,3 @@
+p, 1, /api/v1/roles*, *
+p, 1, /api/v1/users*, *
+p, 1, /api/v1/auth*, *
